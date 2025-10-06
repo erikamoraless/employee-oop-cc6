@@ -28,3 +28,20 @@ const e1 = new Employee("Eren", "Psychology");
 const e2 = new Employee("Mikasa", "Physics");
 const m1 = new Manager("Hange", "Chemisty", 5);
 const m2 = new Manager("Levi", "Mathematics", 19);
+
+//step 5
+class Company {
+  constructor() {
+    this.employees = []; 
+  }
+
+  addEmployee(employee) {
+    this.employees.push(employee); 
+  }
+
+  listEmployees() {
+    this.employees.forEach(emp => {
+      console.log(emp.describe());
+    });
+  }
+}
