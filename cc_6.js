@@ -45,3 +45,15 @@ class Company {
     });
   }
 }
+
+//step 6
+const myCompany = new Company();
+
+myCompany.addEmployee(e1);
+myCompany.addEmployee(e2);
+myCompany.addEmployee(e3);
+myCompany.addEmployee(e4);
+
+myCompany.listEmployees();
+
+
